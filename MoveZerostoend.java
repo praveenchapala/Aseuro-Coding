@@ -25,3 +25,34 @@ public class Main{
     }
     
 }
+
+
+
+
+Leetcode approach
+
+    class Solution {
+    public void moveZeroes(int[] nums) {
+        int index=0;
+        for(int i=0;i<nums.length;i++){
+            if(nums[i]!=0){
+                nums[index]=nums[i];
+                index++;
+            }
+        }
+        for(int i=index;i<nums.length;i++){
+            nums[i]=0;
+        }
+        
+    }
+    public static void main(String args[]){
+        Scanner scanner=new Scanner(System.in);
+        int n=scanner.nextInt();
+        int nums[]=new int[n];
+        for(int i=0;i<n;i++){
+            nums[i]=scanner.nextInt();
+        }
+        Solution obj=new Solution();
+        obj.moveZeroes(nums);
+    }
+}
