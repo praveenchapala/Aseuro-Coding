@@ -14,5 +14,12 @@ public class Main{
         System.out.println(s1.replace('e','z'));
         System.out.println(s1.length());
         System.out.println(s1.concat("ABC"));
+
+        StringBuilder sb=new StringBuilder();
+        sb.append("Hello");
+        sb.append(" ");
+        sb.append("Java"); //for mutable strings we use append() method to concatenate the pieces of strings
+        //and for immutable strings we use concat() and "+" operator to concatenate two Strings
+        
     }
 }
