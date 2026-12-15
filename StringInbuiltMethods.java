@@ -20,6 +20,8 @@ public class Main{
         sb.append(" ");
         sb.append("Java"); //for mutable strings we use append() method to concatenate the pieces of strings
         //and for immutable strings we use concat() and "+" operator to concatenate two Strings
+        String greeting = sb.toString();
+        //toString() converts anykind of string to string 
         
     }
 }
